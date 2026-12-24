@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: gronka-quick-convert
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GRONKA_API_KEY
+        sync: false
